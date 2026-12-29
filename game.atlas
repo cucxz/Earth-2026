@@ -851,3 +851,59 @@ TileSets/AbsoluteUnits/Units/Alvaro de Bazan
   orig: 77, 65
   offset: 0, 0
   index: -1
+UnitIcons/Спутниковый обзор
+  rotate: false
+  xy: 343, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Спутниковый обзор
+  rotate: false
+  xy: 343, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Распределённая энергетика
+  rotate: false
+  xy: 768, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Мобильная артиллерия
+  rotate: false
+  xy: 173, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Торговые коридоры
+  rotate: false
+  xy: 683, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Быстрое развёртывание
+  rotate: false
+  xy: 3, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Промышленная кооперация
+  rotate: false
+  xy: 938, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Единое командование
+  rotate: false
+  xy: 258, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
