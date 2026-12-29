@@ -1,0 +1,67 @@
+[
+  {
+    "columnNumber": 17,
+    "era": "Future era",
+    "techCost": 11200,
+    "buildingCost": 750,
+    "wonderCost": 1350,
+    "techs": [
+      {
+        "name": "Global Finance",
+        "row": 2,
+        "prerequisites": [
+          "Globalization",
+          "Particle Physics"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Satellite Networks",
+        "row": 5,
+        "prerequisites": [
+          "Nuclear Fusion",
+          "Nanotechnology",
+          "Stealth"
+        ],
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "columnNumber": 18,
+    "era": "Future era",
+    "techCost": 13400,
+    "buildingCost": 750,
+    "wonderCost": 1350,
+    "techs": [
+      {
+        "name": "Earth Observation",
+        "row": 4,
+        "prerequisites": [
+          "Global Finance",
+          "Satellite Networks"
+        ],
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "columnNumber": 19,
+    "era": "Future era",
+    "techCost": 15500,
+    "buildingCost": 750,
+    "wonderCost": 1350,
+    "techs": [
+      {
+        "name": "Applied Research",
+        "row": 4,
+        "prerequisites": [
+          "Earth Observation"
+        ],
+        "uniques": [
+          "Can be continually researched"
+        ]
+      }
+    ]
+  }
+]

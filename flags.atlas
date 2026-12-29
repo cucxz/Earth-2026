@@ -1,0 +1,2764 @@
+
+flags.png
+size: 1024, 1024
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+NationPortraits/Russia
+  rotate: false
+  xy: 2, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/Russia
+  rotate: false
+  xy: 2, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/America
+  rotate: false
+  xy: 70, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/America
+  rotate: false
+  xy: 70, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/China
+  rotate: false
+  xy: 138, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/China
+  rotate: false
+  xy: 138, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/India
+  rotate: false
+  xy: 206, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/India
+  rotate: false
+  xy: 206, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/England
+  rotate: false
+  xy: 274, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/England
+  rotate: false
+  xy: 274, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/France
+  rotate: false
+  xy: 342, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/France
+  rotate: false
+  xy: 342, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/Germany
+  rotate: false
+  xy: 410, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/Germany
+  rotate: false
+  xy: 410, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 UKR
+  rotate: false
+  xy: 478, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 UKR
+  rotate: false
+  xy: 478, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/Japan
+  rotate: false
+  xy: 546, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/Japan
+  rotate: false
+  xy: 546, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/Rome
+  rotate: false
+  xy: 614, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/Rome
+  rotate: false
+  xy: 614, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BRA
+  rotate: false
+  xy: 682, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BRA
+  rotate: false
+  xy: 682, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 CAN
+  rotate: false
+  xy: 750, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 CAN
+  rotate: false
+  xy: 750, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/The Ottomans
+  rotate: false
+  xy: 818, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/The Ottomans
+  rotate: false
+  xy: 818, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 POL
+  rotate: false
+  xy: 886, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 POL
+  rotate: false
+  xy: 886, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/Persia
+  rotate: false
+  xy: 954, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/Persia
+  rotate: false
+  xy: 954, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ISR
+  rotate: false
+  xy: 2, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ISR
+  rotate: false
+  xy: 2, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/Arabia
+  rotate: false
+  xy: 70, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/Arabia
+  rotate: false
+  xy: 70, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/Korea
+  rotate: false
+  xy: 138, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/Korea
+  rotate: false
+  xy: 138, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 PRK
+  rotate: false
+  xy: 206, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 PRK
+  rotate: false
+  xy: 206, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 AUS
+  rotate: false
+  xy: 274, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 AUS
+  rotate: false
+  xy: 274, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MEX
+  rotate: false
+  xy: 342, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MEX
+  rotate: false
+  xy: 342, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/Egypt
+  rotate: false
+  xy: 410, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/Egypt
+  rotate: false
+  xy: 410, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 IDN
+  rotate: false
+  xy: 478, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 IDN
+  rotate: false
+  xy: 478, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 PAK
+  rotate: false
+  xy: 546, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 PAK
+  rotate: false
+  xy: 546, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/Spain
+  rotate: false
+  xy: 614, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/Spain
+  rotate: false
+  xy: 614, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ZAF
+  rotate: false
+  xy: 682, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ZAF
+  rotate: false
+  xy: 682, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ARG
+  rotate: false
+  xy: 750, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ARG
+  rotate: false
+  xy: 750, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 KAZ
+  rotate: false
+  xy: 818, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 KAZ
+  rotate: false
+  xy: 818, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BLR
+  rotate: false
+  xy: 886, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BLR
+  rotate: false
+  xy: 886, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 VNM
+  rotate: false
+  xy: 954, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 VNM
+  rotate: false
+  xy: 954, 72
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 TWN
+  rotate: false
+  xy: 2, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 TWN
+  rotate: false
+  xy: 2, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/Sweden
+  rotate: false
+  xy: 70, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/Sweden
+  rotate: false
+  xy: 70, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 FIN
+  rotate: false
+  xy: 138, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 FIN
+  rotate: false
+  xy: 138, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 NOR
+  rotate: false
+  xy: 206, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 NOR
+  rotate: false
+  xy: 206, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 NLD
+  rotate: false
+  xy: 274, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 NLD
+  rotate: false
+  xy: 274, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 GRC
+  rotate: false
+  xy: 342, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 GRC
+  rotate: false
+  xy: 342, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 NGA
+  rotate: false
+  xy: 410, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 NGA
+  rotate: false
+  xy: 410, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ETH
+  rotate: false
+  xy: 478, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ETH
+  rotate: false
+  xy: 478, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 THA
+  rotate: false
+  xy: 546, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 THA
+  rotate: false
+  xy: 546, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ARE
+  rotate: false
+  xy: 614, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ARE
+  rotate: false
+  xy: 614, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 DZA
+  rotate: false
+  xy: 682, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 DZA
+  rotate: false
+  xy: 682, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 VEN
+  rotate: false
+  xy: 750, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 VEN
+  rotate: false
+  xy: 750, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 COL
+  rotate: false
+  xy: 818, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 COL
+  rotate: false
+  xy: 818, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 CHL
+  rotate: false
+  xy: 886, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 CHL
+  rotate: false
+  xy: 886, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ROU
+  rotate: false
+  xy: 954, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ROU
+  rotate: false
+  xy: 954, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SYR
+  rotate: false
+  xy: 2, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SYR
+  rotate: false
+  xy: 2, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 IRQ
+  rotate: false
+  xy: 70, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 IRQ
+  rotate: false
+  xy: 70, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 PHL
+  rotate: false
+  xy: 138, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 PHL
+  rotate: false
+  xy: 138, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 NZL
+  rotate: false
+  xy: 206, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 NZL
+  rotate: false
+  xy: 206, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 CHE
+  rotate: false
+  xy: 274, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 CHE
+  rotate: false
+  xy: 274, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 AUT
+  rotate: false
+  xy: 342, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 AUT
+  rotate: false
+  xy: 342, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 CUB
+  rotate: false
+  xy: 410, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 CUB
+  rotate: false
+  xy: 410, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BGD
+  rotate: false
+  xy: 478, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BGD
+  rotate: false
+  xy: 478, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 UZB
+  rotate: false
+  xy: 546, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 UZB
+  rotate: false
+  xy: 546, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 AFG
+  rotate: false
+  xy: 614, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 AFG
+  rotate: false
+  xy: 614, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 AGO
+  rotate: false
+  xy: 682, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 AGO
+  rotate: false
+  xy: 682, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ALB
+  rotate: false
+  xy: 750, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ALB
+  rotate: false
+  xy: 750, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 AND
+  rotate: false
+  xy: 818, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 AND
+  rotate: false
+  xy: 818, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ARM
+  rotate: false
+  xy: 886, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ARM
+  rotate: false
+  xy: 886, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ATG
+  rotate: false
+  xy: 954, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ATG
+  rotate: false
+  xy: 954, 212
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 AZE
+  rotate: false
+  xy: 2, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 AZE
+  rotate: false
+  xy: 2, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BDI
+  rotate: false
+  xy: 70, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BDI
+  rotate: false
+  xy: 70, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BEL
+  rotate: false
+  xy: 138, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BEL
+  rotate: false
+  xy: 138, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BEN
+  rotate: false
+  xy: 206, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BEN
+  rotate: false
+  xy: 206, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BFA
+  rotate: false
+  xy: 274, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BFA
+  rotate: false
+  xy: 274, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BGR
+  rotate: false
+  xy: 342, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BGR
+  rotate: false
+  xy: 342, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BHR
+  rotate: false
+  xy: 410, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BHR
+  rotate: false
+  xy: 410, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BHS
+  rotate: false
+  xy: 478, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BHS
+  rotate: false
+  xy: 478, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BIH
+  rotate: false
+  xy: 546, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BIH
+  rotate: false
+  xy: 546, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BLZ
+  rotate: false
+  xy: 614, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BLZ
+  rotate: false
+  xy: 614, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BOL
+  rotate: false
+  xy: 682, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BOL
+  rotate: false
+  xy: 682, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BRB
+  rotate: false
+  xy: 750, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BRB
+  rotate: false
+  xy: 750, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BRN
+  rotate: false
+  xy: 818, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BRN
+  rotate: false
+  xy: 818, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BTN
+  rotate: false
+  xy: 886, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BTN
+  rotate: false
+  xy: 886, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 BWA
+  rotate: false
+  xy: 954, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 BWA
+  rotate: false
+  xy: 954, 282
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 CAF
+  rotate: false
+  xy: 2, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 CAF
+  rotate: false
+  xy: 2, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 CIV
+  rotate: false
+  xy: 70, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 CIV
+  rotate: false
+  xy: 70, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 CMR
+  rotate: false
+  xy: 138, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 CMR
+  rotate: false
+  xy: 138, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 COD
+  rotate: false
+  xy: 206, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 COD
+  rotate: false
+  xy: 206, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 COG
+  rotate: false
+  xy: 274, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 COG
+  rotate: false
+  xy: 274, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 COM
+  rotate: false
+  xy: 342, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 COM
+  rotate: false
+  xy: 342, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 CPV
+  rotate: false
+  xy: 410, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 CPV
+  rotate: false
+  xy: 410, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 CRI
+  rotate: false
+  xy: 478, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 CRI
+  rotate: false
+  xy: 478, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 CYP
+  rotate: false
+  xy: 546, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 CYP
+  rotate: false
+  xy: 546, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 CZE
+  rotate: false
+  xy: 614, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 CZE
+  rotate: false
+  xy: 614, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 DJI
+  rotate: false
+  xy: 682, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 DJI
+  rotate: false
+  xy: 682, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 DMA
+  rotate: false
+  xy: 750, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 DMA
+  rotate: false
+  xy: 750, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 DNK
+  rotate: false
+  xy: 818, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 DNK
+  rotate: false
+  xy: 818, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 DOM
+  rotate: false
+  xy: 886, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 DOM
+  rotate: false
+  xy: 886, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ECU
+  rotate: false
+  xy: 954, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ECU
+  rotate: false
+  xy: 954, 352
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ERI
+  rotate: false
+  xy: 2, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ERI
+  rotate: false
+  xy: 2, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 EST
+  rotate: false
+  xy: 70, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 EST
+  rotate: false
+  xy: 70, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 FJI
+  rotate: false
+  xy: 138, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 FJI
+  rotate: false
+  xy: 138, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 FSM
+  rotate: false
+  xy: 206, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 FSM
+  rotate: false
+  xy: 206, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 GAB
+  rotate: false
+  xy: 274, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 GAB
+  rotate: false
+  xy: 274, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 GEO
+  rotate: false
+  xy: 342, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 GEO
+  rotate: false
+  xy: 342, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 GHA
+  rotate: false
+  xy: 410, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 GHA
+  rotate: false
+  xy: 410, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 GIN
+  rotate: false
+  xy: 478, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 GIN
+  rotate: false
+  xy: 478, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 GMB
+  rotate: false
+  xy: 546, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 GMB
+  rotate: false
+  xy: 546, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 GNB
+  rotate: false
+  xy: 614, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 GNB
+  rotate: false
+  xy: 614, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 GNQ
+  rotate: false
+  xy: 682, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 GNQ
+  rotate: false
+  xy: 682, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 GRD
+  rotate: false
+  xy: 750, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 GRD
+  rotate: false
+  xy: 750, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 GTM
+  rotate: false
+  xy: 818, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 GTM
+  rotate: false
+  xy: 818, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 GUY
+  rotate: false
+  xy: 886, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 GUY
+  rotate: false
+  xy: 886, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 HND
+  rotate: false
+  xy: 954, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 HND
+  rotate: false
+  xy: 954, 422
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 HRV
+  rotate: false
+  xy: 2, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 HRV
+  rotate: false
+  xy: 2, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 HTI
+  rotate: false
+  xy: 70, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 HTI
+  rotate: false
+  xy: 70, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 HUN
+  rotate: false
+  xy: 138, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 HUN
+  rotate: false
+  xy: 138, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 IRL
+  rotate: false
+  xy: 206, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 IRL
+  rotate: false
+  xy: 206, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ISL
+  rotate: false
+  xy: 274, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ISL
+  rotate: false
+  xy: 274, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 JAM
+  rotate: false
+  xy: 342, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 JAM
+  rotate: false
+  xy: 342, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 JOR
+  rotate: false
+  xy: 410, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 JOR
+  rotate: false
+  xy: 410, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 KEN
+  rotate: false
+  xy: 478, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 KEN
+  rotate: false
+  xy: 478, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 KGZ
+  rotate: false
+  xy: 546, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 KGZ
+  rotate: false
+  xy: 546, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 KHM
+  rotate: false
+  xy: 614, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 KHM
+  rotate: false
+  xy: 614, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 KIR
+  rotate: false
+  xy: 682, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 KIR
+  rotate: false
+  xy: 682, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 KNA
+  rotate: false
+  xy: 750, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 KNA
+  rotate: false
+  xy: 750, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 KOS
+  rotate: false
+  xy: 818, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 KOS
+  rotate: false
+  xy: 818, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 KWT
+  rotate: false
+  xy: 886, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 KWT
+  rotate: false
+  xy: 886, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 LAO
+  rotate: false
+  xy: 954, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 LAO
+  rotate: false
+  xy: 954, 492
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 LBN
+  rotate: false
+  xy: 2, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 LBN
+  rotate: false
+  xy: 2, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 LBR
+  rotate: false
+  xy: 70, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 LBR
+  rotate: false
+  xy: 70, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 LBY
+  rotate: false
+  xy: 138, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 LBY
+  rotate: false
+  xy: 138, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 LCA
+  rotate: false
+  xy: 206, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 LCA
+  rotate: false
+  xy: 206, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 LIE
+  rotate: false
+  xy: 274, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 LIE
+  rotate: false
+  xy: 274, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 LKA
+  rotate: false
+  xy: 342, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 LKA
+  rotate: false
+  xy: 342, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 LSO
+  rotate: false
+  xy: 410, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 LSO
+  rotate: false
+  xy: 410, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 LTU
+  rotate: false
+  xy: 478, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 LTU
+  rotate: false
+  xy: 478, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 LUX
+  rotate: false
+  xy: 546, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 LUX
+  rotate: false
+  xy: 546, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 LVA
+  rotate: false
+  xy: 614, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 LVA
+  rotate: false
+  xy: 614, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MAR
+  rotate: false
+  xy: 682, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MAR
+  rotate: false
+  xy: 682, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MCO
+  rotate: false
+  xy: 750, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MCO
+  rotate: false
+  xy: 750, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MDA
+  rotate: false
+  xy: 818, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MDA
+  rotate: false
+  xy: 818, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MDG
+  rotate: false
+  xy: 886, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MDG
+  rotate: false
+  xy: 886, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MDV
+  rotate: false
+  xy: 954, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MDV
+  rotate: false
+  xy: 954, 562
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MHL
+  rotate: false
+  xy: 2, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MHL
+  rotate: false
+  xy: 2, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MKD
+  rotate: false
+  xy: 70, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MKD
+  rotate: false
+  xy: 70, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MLI
+  rotate: false
+  xy: 138, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MLI
+  rotate: false
+  xy: 138, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MLT
+  rotate: false
+  xy: 206, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MLT
+  rotate: false
+  xy: 206, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MMR
+  rotate: false
+  xy: 274, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MMR
+  rotate: false
+  xy: 274, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MNE
+  rotate: false
+  xy: 342, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MNE
+  rotate: false
+  xy: 342, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MNG
+  rotate: false
+  xy: 410, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MNG
+  rotate: false
+  xy: 410, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MOZ
+  rotate: false
+  xy: 478, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MOZ
+  rotate: false
+  xy: 478, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MRT
+  rotate: false
+  xy: 546, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MRT
+  rotate: false
+  xy: 546, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MUS
+  rotate: false
+  xy: 614, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MUS
+  rotate: false
+  xy: 614, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MWI
+  rotate: false
+  xy: 682, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MWI
+  rotate: false
+  xy: 682, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 MYS
+  rotate: false
+  xy: 750, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 MYS
+  rotate: false
+  xy: 750, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 NAM
+  rotate: false
+  xy: 818, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 NAM
+  rotate: false
+  xy: 818, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 NER
+  rotate: false
+  xy: 886, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 NER
+  rotate: false
+  xy: 886, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 NIC
+  rotate: false
+  xy: 954, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 NIC
+  rotate: false
+  xy: 954, 632
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 NPL
+  rotate: false
+  xy: 2, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 NPL
+  rotate: false
+  xy: 2, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 NRU
+  rotate: false
+  xy: 70, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 NRU
+  rotate: false
+  xy: 70, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 OMN
+  rotate: false
+  xy: 138, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 OMN
+  rotate: false
+  xy: 138, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 PAN
+  rotate: false
+  xy: 206, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 PAN
+  rotate: false
+  xy: 206, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 PER
+  rotate: false
+  xy: 274, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 PER
+  rotate: false
+  xy: 274, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 PLW
+  rotate: false
+  xy: 342, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 PLW
+  rotate: false
+  xy: 342, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 PNG
+  rotate: false
+  xy: 410, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 PNG
+  rotate: false
+  xy: 410, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 PRT
+  rotate: false
+  xy: 478, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 PRT
+  rotate: false
+  xy: 478, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 PRY
+  rotate: false
+  xy: 546, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 PRY
+  rotate: false
+  xy: 546, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 PSX
+  rotate: false
+  xy: 614, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 PSX
+  rotate: false
+  xy: 614, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 QAT
+  rotate: false
+  xy: 682, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 QAT
+  rotate: false
+  xy: 682, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 RWA
+  rotate: false
+  xy: 750, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 RWA
+  rotate: false
+  xy: 750, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SDN
+  rotate: false
+  xy: 818, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SDN
+  rotate: false
+  xy: 818, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SDS
+  rotate: false
+  xy: 886, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SDS
+  rotate: false
+  xy: 886, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SEN
+  rotate: false
+  xy: 954, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SEN
+  rotate: false
+  xy: 954, 702
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SGP
+  rotate: false
+  xy: 2, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SGP
+  rotate: false
+  xy: 2, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SLB
+  rotate: false
+  xy: 70, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SLB
+  rotate: false
+  xy: 70, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SLE
+  rotate: false
+  xy: 138, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SLE
+  rotate: false
+  xy: 138, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SLV
+  rotate: false
+  xy: 206, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SLV
+  rotate: false
+  xy: 206, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SMR
+  rotate: false
+  xy: 274, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SMR
+  rotate: false
+  xy: 274, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SOM
+  rotate: false
+  xy: 342, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SOM
+  rotate: false
+  xy: 342, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SRB
+  rotate: false
+  xy: 410, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SRB
+  rotate: false
+  xy: 410, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 STP
+  rotate: false
+  xy: 478, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 STP
+  rotate: false
+  xy: 478, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SUR
+  rotate: false
+  xy: 546, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SUR
+  rotate: false
+  xy: 546, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SVK
+  rotate: false
+  xy: 614, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SVK
+  rotate: false
+  xy: 614, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SVN
+  rotate: false
+  xy: 682, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SVN
+  rotate: false
+  xy: 682, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SWZ
+  rotate: false
+  xy: 750, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SWZ
+  rotate: false
+  xy: 750, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 SYC
+  rotate: false
+  xy: 818, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 SYC
+  rotate: false
+  xy: 818, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 TCD
+  rotate: false
+  xy: 886, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 TCD
+  rotate: false
+  xy: 886, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 TGO
+  rotate: false
+  xy: 954, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 TGO
+  rotate: false
+  xy: 954, 772
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 TJK
+  rotate: false
+  xy: 2, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 TJK
+  rotate: false
+  xy: 2, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 TKM
+  rotate: false
+  xy: 70, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 TKM
+  rotate: false
+  xy: 70, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 TLS
+  rotate: false
+  xy: 138, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 TLS
+  rotate: false
+  xy: 138, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 TON
+  rotate: false
+  xy: 206, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 TON
+  rotate: false
+  xy: 206, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 TTO
+  rotate: false
+  xy: 274, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 TTO
+  rotate: false
+  xy: 274, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 TUN
+  rotate: false
+  xy: 342, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 TUN
+  rotate: false
+  xy: 342, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 TUV
+  rotate: false
+  xy: 410, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 TUV
+  rotate: false
+  xy: 410, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 TZA
+  rotate: false
+  xy: 478, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 TZA
+  rotate: false
+  xy: 478, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 UGA
+  rotate: false
+  xy: 546, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 UGA
+  rotate: false
+  xy: 546, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 URY
+  rotate: false
+  xy: 614, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 URY
+  rotate: false
+  xy: 614, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 VAT
+  rotate: false
+  xy: 682, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 VAT
+  rotate: false
+  xy: 682, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 VCT
+  rotate: false
+  xy: 750, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 VCT
+  rotate: false
+  xy: 750, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 VUT
+  rotate: false
+  xy: 818, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 VUT
+  rotate: false
+  xy: 818, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 WSM
+  rotate: false
+  xy: 886, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 WSM
+  rotate: false
+  xy: 886, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 YEM
+  rotate: false
+  xy: 954, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 YEM
+  rotate: false
+  xy: 954, 842
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ZMB
+  rotate: false
+  xy: 2, 912
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ZMB
+  rotate: false
+  xy: 2, 912
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationPortraits/E26 ZWE
+  rotate: false
+  xy: 70, 912
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/E26 ZWE
+  rotate: false
+  xy: 70, 912
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1

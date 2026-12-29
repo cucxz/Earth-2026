@@ -1,0 +1,853 @@
+
+game.png
+size: 1024, 1024
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+UnitIcons/Airborne Rangers
+  rotate: false
+  xy: 3, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Patrol UAV
+  rotate: false
+  xy: 88, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Wheeled Artillery
+  rotate: false
+  xy: 173, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/T-90M
+  rotate: false
+  xy: 258, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Su-35S
+  rotate: false
+  xy: 343, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/S-400
+  rotate: false
+  xy: 428, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/M1A2 Abrams
+  rotate: false
+  xy: 513, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/F-22 Raptor
+  rotate: false
+  xy: 598, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/AH-64 Apache
+  rotate: false
+  xy: 683, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/ZTZ-99A
+  rotate: false
+  xy: 768, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Chengdu J-20
+  rotate: false
+  xy: 853, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Type 055
+  rotate: false
+  xy: 938, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Leopard 2A7
+  rotate: false
+  xy: 3, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Eurofighter DE
+  rotate: false
+  xy: 88, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Puma IFV
+  rotate: false
+  xy: 173, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Leclerc XLR
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Rafale C
+  rotate: false
+  xy: 343, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Tigre HAD
+  rotate: false
+  xy: 428, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Challenger 2
+  rotate: false
+  xy: 513, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Typhoon FGR4
+  rotate: false
+  xy: 598, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Astute class
+  rotate: false
+  xy: 683, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Type 10 MBT
+  rotate: false
+  xy: 768, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Mitsubishi F-2
+  rotate: false
+  xy: 853, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Maya class
+  rotate: false
+  xy: 938, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/K2 Black Panther
+  rotate: false
+  xy: 3, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/KF-16
+  rotate: false
+  xy: 88, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/K21 IFV
+  rotate: false
+  xy: 173, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Arjun Mk I
+  rotate: false
+  xy: 258, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Su-30MKI
+  rotate: false
+  xy: 343, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Pinaka
+  rotate: false
+  xy: 428, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/M60T Sabra
+  rotate: false
+  xy: 513, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/F-16 Ozgur
+  rotate: false
+  xy: 598, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/T129 ATAK
+  rotate: false
+  xy: 683, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/C1 Ariete
+  rotate: false
+  xy: 768, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/F-2000A
+  rotate: false
+  xy: 853, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Dardo IFV
+  rotate: false
+  xy: 938, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/M1A1 Egypt
+  rotate: false
+  xy: 3, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Rafale EM
+  rotate: false
+  xy: 88, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Ka-52 Nile
+  rotate: false
+  xy: 173, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/M1A2S
+  rotate: false
+  xy: 258, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/F-15SA
+  rotate: false
+  xy: 343, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Patriot PAC-3
+  rotate: false
+  xy: 428, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Karrar
+  rotate: false
+  xy: 513, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/F-14A Tomcat
+  rotate: false
+  xy: 598, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Bavar-373
+  rotate: false
+  xy: 683, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Strv 122
+  rotate: false
+  xy: 768, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/JAS 39 Gripen
+  rotate: false
+  xy: 853, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/CV90
+  rotate: false
+  xy: 938, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Leopardo 2E
+  rotate: false
+  xy: 3, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/EF-18 Hornet
+  rotate: false
+  xy: 88, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Alvaro de Bazan
+  rotate: false
+  xy: 173, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Global Finance
+  rotate: false
+  xy: 258, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Satellite Networks
+  rotate: false
+  xy: 343, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Earth Observation
+  rotate: false
+  xy: 428, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Applied Research
+  rotate: false
+  xy: 513, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Diplomatic Academy
+  rotate: false
+  xy: 598, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Export Credit Agency
+  rotate: false
+  xy: 683, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Joint Research Council
+  rotate: false
+  xy: 768, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/International Aid Office
+  rotate: false
+  xy: 853, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Reconstruction Fund
+  rotate: false
+  xy: 938, 343
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Civil Satellite Charter
+  rotate: false
+  xy: 3, 428
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+MW/Cabinet Meeting
+  rotate: false
+  xy: 88, 428
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+MW/National Budget
+  rotate: false
+  xy: 173, 428
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+MW/Wartime Industry
+  rotate: false
+  xy: 258, 428
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+MW/Foreign Office
+  rotate: false
+  xy: 343, 428
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+MW/National Defence
+  rotate: false
+  xy: 428, 428
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+MW/Campaign Council
+  rotate: false
+  xy: 513, 428
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+MW/Joint Command
+  rotate: false
+  xy: 598, 428
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+MW/Bilateral Summit
+  rotate: false
+  xy: 683, 428
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+MW/Trade Restrictions
+  rotate: false
+  xy: 768, 428
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Airborne Rangers
+  rotate: false
+  xy: 853, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Patrol UAV
+  rotate: false
+  xy: 938, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Wheeled Artillery
+  rotate: false
+  xy: 3, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/T-90M
+  rotate: false
+  xy: 88, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Su-35S
+  rotate: false
+  xy: 173, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/S-400
+  rotate: false
+  xy: 258, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/M1A2 Abrams
+  rotate: false
+  xy: 343, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/F-22 Raptor
+  rotate: false
+  xy: 428, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/AH-64 Apache
+  rotate: false
+  xy: 513, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/ZTZ-99A
+  rotate: false
+  xy: 598, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Chengdu J-20
+  rotate: false
+  xy: 683, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Type 055
+  rotate: false
+  xy: 768, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Leopard 2A7
+  rotate: false
+  xy: 853, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Eurofighter DE
+  rotate: false
+  xy: 938, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Puma IFV
+  rotate: false
+  xy: 3, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Leclerc XLR
+  rotate: false
+  xy: 88, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Rafale C
+  rotate: false
+  xy: 173, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Tigre HAD
+  rotate: false
+  xy: 258, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Challenger 2
+  rotate: false
+  xy: 343, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Typhoon FGR4
+  rotate: false
+  xy: 428, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Astute class
+  rotate: false
+  xy: 513, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Type 10 MBT
+  rotate: false
+  xy: 598, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Mitsubishi F-2
+  rotate: false
+  xy: 683, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Maya class
+  rotate: false
+  xy: 768, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/K2 Black Panther
+  rotate: false
+  xy: 853, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/KF-16
+  rotate: false
+  xy: 938, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/K21 IFV
+  rotate: false
+  xy: 3, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Arjun Mk I
+  rotate: false
+  xy: 88, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Su-30MKI
+  rotate: false
+  xy: 173, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Pinaka
+  rotate: false
+  xy: 258, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/M60T Sabra
+  rotate: false
+  xy: 343, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/F-16 Ozgur
+  rotate: false
+  xy: 428, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/T129 ATAK
+  rotate: false
+  xy: 513, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/C1 Ariete
+  rotate: false
+  xy: 598, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/F-2000A
+  rotate: false
+  xy: 683, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Dardo IFV
+  rotate: false
+  xy: 768, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/M1A1 Egypt
+  rotate: false
+  xy: 853, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Rafale EM
+  rotate: false
+  xy: 938, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Ka-52 Nile
+  rotate: false
+  xy: 3, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/M1A2S
+  rotate: false
+  xy: 88, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/F-15SA
+  rotate: false
+  xy: 173, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Patriot PAC-3
+  rotate: false
+  xy: 258, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Karrar
+  rotate: false
+  xy: 343, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/F-14A Tomcat
+  rotate: false
+  xy: 428, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Bavar-373
+  rotate: false
+  xy: 513, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Strv 122
+  rotate: false
+  xy: 598, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/JAS 39 Gripen
+  rotate: false
+  xy: 683, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/CV90
+  rotate: false
+  xy: 768, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Leopardo 2E
+  rotate: false
+  xy: 853, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/EF-18 Hornet
+  rotate: false
+  xy: 938, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Alvaro de Bazan
+  rotate: false
+  xy: 3, 853
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,988 @@
+[
+  {
+    "name": "Modern Armor",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 100,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot"
+  },
+  {
+    "name": "Airborne Rangers",
+    "unitType": "Gunpowder",
+    "movement": 3,
+    "strength": 82,
+    "cost": 415,
+    "requiredTech": "Mobile Tactics",
+    "uniques": [
+      "May Paradrop to [Land] tiles up to [5] tiles away <in [{Friendly} {Land}] tiles>",
+      "Never appears as a Barbarian unit",
+      "[+1] Sight"
+    ],
+    "attackSound": "shot"
+  },
+  {
+    "name": "Paratrooper",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 65,
+    "cost": 375,
+    "requiredTech": "Radar",
+    "uniques": [
+      "May Paradrop to [Land] tiles up to [5] tiles away <in [{Friendly} {Land}] tiles>",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "shot",
+    "upgradesTo": "Airborne Rangers"
+  },
+  {
+    "name": "Patrol UAV",
+    "unitType": "Bomber",
+    "movement": 1,
+    "strength": 44,
+    "rangedStrength": 44,
+    "range": 8,
+    "cost": 280,
+    "requiredTech": "Satellite Networks",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[+5] Sight",
+      "Can see over obstacles",
+      "Cannot be carried by [Carrier] units"
+    ],
+    "promotions": [],
+    "attackSound": "bombing"
+  },
+  {
+    "name": "Wheeled Artillery",
+    "unitType": "Siege",
+    "movement": 4,
+    "strength": 55,
+    "rangedStrength": 67,
+    "range": 2,
+    "cost": 440,
+    "requiredTech": "Mobile Tactics",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "promotions": [
+      "Indirect Fire"
+    ],
+    "attackSound": "artillery"
+  },
+  {
+    "name": "T-90M",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 112,
+    "cost": 445,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Russia",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "Su-35S",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 75,
+    "rangedStrength": 78,
+    "range": 12,
+    "interceptRange": 12,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "Russia",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "S-400",
+    "unitType": "Gunpowder",
+    "movement": 3,
+    "interceptRange": 3,
+    "strength": 70,
+    "cost": 425,
+    "requiredTech": "Rocketry",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Air] units>",
+      "[+150]% Strength <vs [Helicopter] units>",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "missile",
+    "uniqueTo": "Russia",
+    "replaces": "Mobile SAM"
+  },
+  {
+    "name": "M1A2 Abrams",
+    "unitType": "Armored",
+    "movement": 6,
+    "strength": 106,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "America",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "F-22 Raptor",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 80,
+    "rangedStrength": 84,
+    "range": 10,
+    "interceptRange": 10,
+    "cost": 450,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "America",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "AH-64 Apache",
+    "unitType": "Helicopter",
+    "movement": 7,
+    "strength": 66,
+    "cost": 425,
+    "requiredTech": "Computers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[+100]% Strength <vs [Armored] units>",
+      "No defensive terrain bonus",
+      "Can move after attacking",
+      "All tiles cost 1 movement",
+      "Ignores Zone of Control",
+      "Unable to capture cities",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "machinegun",
+    "uniqueTo": "America",
+    "replaces": "Helicopter Gunship"
+  },
+  {
+    "name": "ZTZ-99A",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 104,
+    "cost": 380,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "China",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "Chengdu J-20",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 75,
+    "rangedStrength": 78,
+    "range": 10,
+    "interceptRange": 10,
+    "cost": 385,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "China",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "Type 055",
+    "unitType": "Ranged Water",
+    "movement": 7,
+    "strength": 80,
+    "rangedStrength": 106,
+    "range": 3,
+    "interceptRange": 3,
+    "cost": 425,
+    "requiredTech": "Robotics",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "Can see invisible [Submarine] units",
+      "Can carry [3] [Missile] units",
+      "[+100]% Strength <vs [Submarine] units>",
+      "Never appears as a Barbarian unit"
+    ],
+    "promotions": [
+      "Indirect Fire"
+    ],
+    "attackSound": "shipguns",
+    "uniqueTo": "China",
+    "replaces": "Missile Cruiser"
+  },
+  {
+    "name": "Leopard 2A7",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 109,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit",
+      "[+1] Sight"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Germany",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "Eurofighter DE",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 82,
+    "rangedStrength": 82,
+    "range": 10,
+    "interceptRange": 10,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "Germany",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "Puma IFV",
+    "unitType": "Gunpowder",
+    "movement": 4,
+    "strength": 95,
+    "cost": 375,
+    "requiredTech": "Mobile Tactics",
+    "uniques": [
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Germany",
+    "replaces": "Mechanized Infantry"
+  },
+  {
+    "name": "Leclerc XLR",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 112,
+    "cost": 445,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "France",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "Rafale C",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 75,
+    "rangedStrength": 78,
+    "range": 12,
+    "interceptRange": 12,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "France",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "Tigre HAD",
+    "unitType": "Helicopter",
+    "movement": 7,
+    "strength": 66,
+    "cost": 425,
+    "requiredTech": "Computers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[+100]% Strength <vs [Armored] units>",
+      "No defensive terrain bonus",
+      "Can move after attacking",
+      "All tiles cost 1 movement",
+      "Ignores Zone of Control",
+      "Unable to capture cities",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "machinegun",
+    "uniqueTo": "France",
+    "replaces": "Helicopter Gunship"
+  },
+  {
+    "name": "Challenger 2",
+    "unitType": "Armored",
+    "movement": 6,
+    "strength": 106,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "England",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "Typhoon FGR4",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 80,
+    "rangedStrength": 84,
+    "range": 10,
+    "interceptRange": 10,
+    "cost": 450,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "England",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "Astute class",
+    "unitType": "Submarine",
+    "movement": 6,
+    "strength": 50,
+    "range": 4,
+    "rangedStrength": 89,
+    "cost": 425,
+    "requiredTech": "Telecommunications",
+    "uniques": [
+      "[+75]% Strength <when attacking>",
+      "Can only attack [Water] tiles",
+      "[+1] Sight",
+      "Can carry [2] [Missile] units",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "torpedo",
+    "uniqueTo": "England",
+    "replaces": "Nuclear Submarine"
+  },
+  {
+    "name": "Type 10 MBT",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 104,
+    "cost": 380,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Japan",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "Mitsubishi F-2",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 75,
+    "rangedStrength": 78,
+    "range": 10,
+    "interceptRange": 10,
+    "cost": 385,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "Japan",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "Maya class",
+    "unitType": "Ranged Water",
+    "movement": 7,
+    "strength": 80,
+    "rangedStrength": 106,
+    "range": 3,
+    "interceptRange": 3,
+    "cost": 425,
+    "requiredTech": "Robotics",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "Can see invisible [Submarine] units",
+      "Can carry [3] [Missile] units",
+      "[+100]% Strength <vs [Submarine] units>",
+      "Never appears as a Barbarian unit"
+    ],
+    "promotions": [
+      "Indirect Fire"
+    ],
+    "attackSound": "shipguns",
+    "uniqueTo": "Japan",
+    "replaces": "Missile Cruiser"
+  },
+  {
+    "name": "K2 Black Panther",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 109,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit",
+      "[+1] Sight"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Korea",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "KF-16",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 82,
+    "rangedStrength": 82,
+    "range": 10,
+    "interceptRange": 10,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "Korea",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "K21 IFV",
+    "unitType": "Gunpowder",
+    "movement": 4,
+    "strength": 95,
+    "cost": 375,
+    "requiredTech": "Mobile Tactics",
+    "uniques": [
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Korea",
+    "replaces": "Mechanized Infantry"
+  },
+  {
+    "name": "Arjun Mk I",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 112,
+    "cost": 445,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "India",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "Su-30MKI",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 75,
+    "rangedStrength": 78,
+    "range": 12,
+    "interceptRange": 12,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "India",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "Pinaka",
+    "unitType": "Siege",
+    "movement": 3,
+    "strength": 45,
+    "rangedStrength": 66,
+    "range": 3,
+    "cost": 425,
+    "requiredTech": "Rocketry",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[+200]% Strength <vs cities> <when attacking>",
+      "No defensive terrain bonus",
+      "[-1] Sight",
+      "Never appears as a Barbarian unit"
+    ],
+    "promotions": [
+      "Indirect Fire"
+    ],
+    "attackSound": "artillery",
+    "uniqueTo": "India",
+    "replaces": "Rocket Artillery"
+  },
+  {
+    "name": "M60T Sabra",
+    "unitType": "Armored",
+    "movement": 6,
+    "strength": 106,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "The Ottomans",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "F-16 Ozgur",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 80,
+    "rangedStrength": 84,
+    "range": 10,
+    "interceptRange": 10,
+    "cost": 450,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "The Ottomans",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "T129 ATAK",
+    "unitType": "Helicopter",
+    "movement": 7,
+    "strength": 66,
+    "cost": 425,
+    "requiredTech": "Computers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[+100]% Strength <vs [Armored] units>",
+      "No defensive terrain bonus",
+      "Can move after attacking",
+      "All tiles cost 1 movement",
+      "Ignores Zone of Control",
+      "Unable to capture cities",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "machinegun",
+    "uniqueTo": "The Ottomans",
+    "replaces": "Helicopter Gunship"
+  },
+  {
+    "name": "C1 Ariete",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 104,
+    "cost": 380,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Rome",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "F-2000A",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 75,
+    "rangedStrength": 78,
+    "range": 10,
+    "interceptRange": 10,
+    "cost": 385,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "Rome",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "Dardo IFV",
+    "unitType": "Gunpowder",
+    "movement": 4,
+    "strength": 95,
+    "cost": 375,
+    "requiredTech": "Mobile Tactics",
+    "uniques": [
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Rome",
+    "replaces": "Mechanized Infantry"
+  },
+  {
+    "name": "M1A1 Egypt",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 109,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit",
+      "[+1] Sight"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Egypt",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "Rafale EM",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 82,
+    "rangedStrength": 82,
+    "range": 10,
+    "interceptRange": 10,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "Egypt",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "Ka-52 Nile",
+    "unitType": "Helicopter",
+    "movement": 7,
+    "strength": 66,
+    "cost": 425,
+    "requiredTech": "Computers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[+100]% Strength <vs [Armored] units>",
+      "No defensive terrain bonus",
+      "Can move after attacking",
+      "All tiles cost 1 movement",
+      "Ignores Zone of Control",
+      "Unable to capture cities",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "machinegun",
+    "uniqueTo": "Egypt",
+    "replaces": "Helicopter Gunship"
+  },
+  {
+    "name": "M1A2S",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 112,
+    "cost": 445,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Arabia",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "F-15SA",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 75,
+    "rangedStrength": 78,
+    "range": 12,
+    "interceptRange": 12,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "Arabia",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "Patriot PAC-3",
+    "unitType": "Gunpowder",
+    "movement": 3,
+    "interceptRange": 3,
+    "strength": 70,
+    "cost": 425,
+    "requiredTech": "Rocketry",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Air] units>",
+      "[+150]% Strength <vs [Helicopter] units>",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "missile",
+    "uniqueTo": "Arabia",
+    "replaces": "Mobile SAM"
+  },
+  {
+    "name": "Karrar",
+    "unitType": "Armored",
+    "movement": 6,
+    "strength": 106,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Persia",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "F-14A Tomcat",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 80,
+    "rangedStrength": 84,
+    "range": 10,
+    "interceptRange": 10,
+    "cost": 450,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "Persia",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "Bavar-373",
+    "unitType": "Gunpowder",
+    "movement": 3,
+    "interceptRange": 3,
+    "strength": 70,
+    "cost": 425,
+    "requiredTech": "Rocketry",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Air] units>",
+      "[+150]% Strength <vs [Helicopter] units>",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "missile",
+    "uniqueTo": "Persia",
+    "replaces": "Mobile SAM"
+  },
+  {
+    "name": "Strv 122",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 104,
+    "cost": 380,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Sweden",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "JAS 39 Gripen",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 75,
+    "rangedStrength": 78,
+    "range": 10,
+    "interceptRange": 10,
+    "cost": 385,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "Sweden",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "CV90",
+    "unitType": "Gunpowder",
+    "movement": 4,
+    "strength": 95,
+    "cost": 375,
+    "requiredTech": "Mobile Tactics",
+    "uniques": [
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Sweden",
+    "replaces": "Mechanized Infantry"
+  },
+  {
+    "name": "Leopardo 2E",
+    "unitType": "Armored",
+    "movement": 5,
+    "strength": 109,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "Never appears as a Barbarian unit",
+      "[+1] Sight"
+    ],
+    "attackSound": "tankshot",
+    "uniqueTo": "Spain",
+    "replaces": "Modern Armor"
+  },
+  {
+    "name": "EF-18 Hornet",
+    "unitType": "Fighter",
+    "movement": 1,
+    "strength": 82,
+    "rangedStrength": 82,
+    "range": 10,
+    "interceptRange": 10,
+    "cost": 425,
+    "requiredTech": "Lasers",
+    "requiredResource": "Aluminum",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "[+150]% Strength <vs [Bomber] units>",
+      "[+150]% Strength <vs [Helicopter] units>"
+    ],
+    "attackSound": "jetgun",
+    "uniqueTo": "Spain",
+    "replaces": "Jet Fighter"
+  },
+  {
+    "name": "Alvaro de Bazan",
+    "unitType": "Ranged Water",
+    "movement": 7,
+    "strength": 80,
+    "rangedStrength": 106,
+    "range": 3,
+    "interceptRange": 3,
+    "cost": 425,
+    "requiredTech": "Robotics",
+    "uniques": [
+      "[100]% chance to intercept air attacks",
+      "Can see invisible [Submarine] units",
+      "Can carry [3] [Missile] units",
+      "[+100]% Strength <vs [Submarine] units>",
+      "Never appears as a Barbarian unit"
+    ],
+    "promotions": [
+      "Indirect Fire"
+    ],
+    "attackSound": "shipguns",
+    "uniqueTo": "Spain",
+    "replaces": "Missile Cruiser"
+  }
+]

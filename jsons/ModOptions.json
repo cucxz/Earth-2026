@@ -1,0 +1,26 @@
+{
+  "uniques": [
+    "Mod requires [Civ V - Gods & Kings]"
+  ],
+  "unitsToRemove": [
+    "Giant Death Robot",
+    "SS Engine",
+    "SS Stasis Chamber",
+    "SS Cockpit",
+    "SS Booster"
+  ],
+  "victoriesToRemove": [
+    "Scientific",
+    "Diplomatic",
+    "Cultural",
+    "Time"
+  ],
+  "buildingsToRemove": [
+    "Spaceship Factory",
+    "Apollo Program",
+    "Utopia Project"
+  ],
+  "techsToRemove": [
+    "Future Tech"
+  ]
+}
