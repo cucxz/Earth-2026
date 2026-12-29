@@ -851,20 +851,6 @@ TileSets/AbsoluteUnits/Units/Alvaro de Bazan
   orig: 77, 65
   offset: 0, 0
   index: -1
-UnitIcons/Спутниковый обзор
-  rotate: false
-  xy: 343, 343
-  size: 80, 80
-  orig: 80, 80
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Спутниковый обзор
-  rotate: false
-  xy: 343, 343
-  size: 80, 80
-  orig: 80, 80
-  offset: 0, 0
-  index: -1
 TechIcons/Распределённая энергетика
   rotate: false
   xy: 768, 343
